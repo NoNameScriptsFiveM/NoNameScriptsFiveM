@@ -1,16 +1,43 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**NoNameScriptsFiveM/NoNameScriptsFiveM** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<a href="https://nonamescripts.com"><img src="https://nonamescripts.com/og-image.jpg" alt="NoName Scripts" width="100%"></a>
 
-Here are some ideas to get you started:
+# NoName Scripts
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Premium & free FiveM resources** — ESX • QBCore • Standalone<br>
+Clean code, modern UIs, built to just work.
+
+[🛒 Store](https://nonamescripts.com) · [🎬 YouTube](https://www.youtube.com/@nonamescripts) · [💬 Discord](https://discord.gg/STDkcZeuqT) · [📖 Guides](https://nonamescripts.com/guides)
+
+</div>
+
+---
+
+## 🔧 Scripts
+
+| Script | What it does |
+|---|---|
+| [**WeaponCraft**](https://nonamescripts.com/scripts/weaponcraft) | 3D hologram weapon crafting bench — blueprints, levels, workshop, Mk II skins |
+| [**Gear**](https://nonamescripts.com/scripts/gear) | Weapons & items visible on players' backs, with an in-game Gear Studio |
+| [**Posters**](https://nonamescripts.com/scripts/posters) | Player billboards & ads with staff approval — images and video on walls |
+| [**Phone**](https://nonamescripts.com/scripts/phone) | Full phone: calls, video calls, messages, bank, garage, social apps |
+| [**Multichar**](https://nonamescripts.com/scripts/multichar) | Modern multi-character selection & creation |
+| [**Clothing**](https://nonamescripts.com/scripts/clothing) | Clothing store & outfits with a premium UI |
+| [**Noclip**](https://nonamescripts.com/scripts/noclip) | Smooth staff noclip |
+
+## 📦 Packs
+
+- [**RP Starter Pack**](https://nonamescripts.com/packs/rp-starter-pack) — Multichar + Clothing + Phone
+- [**Weapon Pack**](https://nonamescripts.com/packs/weapon-pack) — WeaponCraft + Gear
+
+## 🎁 Free
+
+- [**Loading Screen**](https://nonamescripts.com/scripts/loading-screen) — free modern loading screen for your server
+
+---
+
+<div align="center">
+
+💬 Questions or custom requests? Join the [Discord](https://discord.gg/STDkcZeuqT).
+
+</div>
