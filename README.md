@@ -23,6 +23,8 @@ Clean code, modern UIs, built to just work.
 | [**Phone**](https://nonamescripts.com/scripts/phone) | Full phone: calls, video calls, messages, bank, garage, social apps |
 | [**Multichar**](https://nonamescripts.com/scripts/multichar) | Modern multi-character selection & creation |
 | [**Clothing**](https://nonamescripts.com/scripts/clothing) | Clothing store & outfits with a premium UI |
+| [**Pause Menu**](https://nonamescripts.com/scripts/pausemenu) | Giant title-screen pause menu with a 3D holographic ID card |
+| [**Rewind**](https://nonamescripts.com/scripts/rewind) | Ghost replay of past actions + police CCTV |
 | [**Noclip**](https://nonamescripts.com/scripts/noclip) | Smooth staff noclip |
 
 ## 📦 Packs
@@ -32,7 +34,15 @@ Clean code, modern UIs, built to just work.
 
 ## 🎁 Free
 
-- [**Loading Screen**](https://nonamescripts.com/scripts/loading-screen) — free modern loading screen for your server
+Free and open source — grab them here on GitHub:
+
+| Script | What it does |
+|---|---|
+| [**NoName HUD**](https://github.com/NoNameScriptsFiveM/noname-hud) | Player HUD with 9 styles and an in-game HUD Studio (`/hud`) |
+| [**NoName Car HUD**](https://github.com/NoNameScriptsFiveM/noname-vehiclehud) | Vehicle HUD with 11 styles, seatbelt, speed limiter and compass (`/carhud`) |
+| [**Loading Screen**](https://github.com/NoNameScriptsFiveM/noname-loadscreen) | Modern animated loading screen with video, music and real progress |
+
+⭐ A star on the repos really helps!
 
 ---
 
