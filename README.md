@@ -41,6 +41,7 @@ Free and open source — grab them here on GitHub:
 | [**NoName HUD**](https://github.com/NoNameScriptsFiveM/noname-hud) | Player HUD with 9 styles and an in-game HUD Studio (`/hud`) |
 | [**NoName Car HUD**](https://github.com/NoNameScriptsFiveM/noname-vehiclehud) | Vehicle HUD with 11 styles, seatbelt, speed limiter and compass (`/carhud`) |
 | [**Loading Screen**](https://github.com/NoNameScriptsFiveM/noname-loadscreen) | Modern animated loading screen with video, music and real progress |
+| [**NoName Dev**](https://github.com/NoNameScriptsFiveM/noname-dev) | Developer menu (`/dev`): search, favorites, entity editor, event spy, zone creator, coords copy |
 
 ⭐ A star on the repos really helps!
 
